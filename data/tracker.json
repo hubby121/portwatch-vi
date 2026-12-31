@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:02:15.824Z",
+  "updated": "2026-12-31T06:10:04.647Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero.jpg",
@@ -1200,7 +1200,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 255,
+        "stars": 256,
         "forks": 18,
         "openIssues": 15,
         "createdAt": "2026-11-20T00:25:27Z",
@@ -1301,7 +1301,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2026-12-30T23:59:06Z",
-        "commits7d": 21,
+        "commits7d": 20,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -2168,7 +2168,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1425,
+        "stars": 1429,
         "pushedAt": "2026-12-29T11:24:21Z"
       }
     },
@@ -3068,7 +3068,7 @@
       "id": "auto-clone-networks",
       "pattern": "Networks of cloned repos",
       "label": "",
-      "count": 292,
+      "count": 317,
       "reason": "Installer lures and re-uploads sharing a name or description across several repos. Flagged automatically by the scout.",
       "members": [
         "FREE-GTA6-LOADING/.github",
@@ -3362,7 +3362,32 @@
         "Fuchsiadesrestore/gta-6",
         "Fuchsiadesrestore/gta-6-launcher",
         "Fuchsiadesrestore/port-gta-6",
-        "PetaConsultantHeart/gta-6-launcher"
+        "PetaConsultantHeart/gta-6-launcher",
+        "Cyclopsbrupulse/gta-6",
+        "Cyclopsbrupulse/vodka-launcher",
+        "Cyclopsbrupulse/gta-6-launcher",
+        "Cyclopsbrupulse/gta-6-github",
+        "Cyclopsbrupulse/port-gta-6",
+        "Stuccoploknit/gta-6-launcher",
+        "Stuccoploknit/gta-6-github",
+        "Stuccoploknit/gta-6",
+        "Stuccoploknit/vodka-launcher",
+        "Stuccoploknit/port-gta-6",
+        "hidegunnershack/vodka-launcher",
+        "hidegunnershack/gta-6-github",
+        "hidegunnershack/gta-6",
+        "hidegunnershack/gta-6-launcher",
+        "hidegunnershack/port-gta-6",
+        "FountainFlyer/gta-6-launcher",
+        "FountainFlyer/gta-6",
+        "FountainFlyer/vodka-launcher",
+        "FountainFlyer/gta-6-github",
+        "FountainFlyer/port-gta-6",
+        "spirecheetahwind/gta-6",
+        "spirecheetahwind/gta-6-launcher",
+        "spirecheetahwind/gta-6-github",
+        "spirecheetahwind/vodka-launcher",
+        "spirecheetahwind/port-gta-6"
       ]
     },
     {
@@ -10537,13 +10562,6 @@
       "pushedAt": "2026-12-23T00:42:25Z"
     },
     {
-      "repo": "hubby121/portwatch-vi",
-      "reason": "thin (substance 34)",
-      "auto": true,
-      "seenAt": "2026-12-23",
-      "pushedAt": "2026-12-22T23:03:01Z"
-    },
-    {
       "repo": "albert79711/ped-wanted-911-mod",
       "reason": "thin (substance 27)",
       "auto": true,
@@ -12164,30 +12182,51 @@
       "pushedAt": "2026-12-30T22:58:58Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-31",
-      "pushedAt": "2026-12-25T23:44:56Z"
-    },
-    {
       "repo": "gitlab.com/sarielhp-pub/prog/26/tingtang",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-31",
       "pushedAt": "2026-12-30T18:08:54.601Z"
+    },
+    {
+      "repo": "muzammilbraingames/GTA-6-PC",
+      "reason": "thin (substance 1)",
+      "auto": true,
+      "seenAt": "2026-12-31",
+      "pushedAt": "2026-12-31T05:33:37Z"
+    },
+    {
+      "repo": "Kompetankedi/gta6-port-cleaner",
+      "reason": "thin (substance 22)",
+      "auto": true,
+      "seenAt": "2026-12-31",
+      "pushedAt": "2026-12-31T02:14:38Z"
+    },
+    {
+      "repo": "hubby121/portwatch-vi",
+      "reason": "thin (substance 34)",
+      "auto": true,
+      "seenAt": "2026-12-31",
+      "pushedAt": "2026-12-31T00:05:44Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-31",
+      "pushedAt": "2026-12-25T23:44:56Z"
     }
   ],
   "changes": [
     {
       "date": "2026-12-31",
       "kind": "new",
-      "text": "Scout spotted NUXX-G/gta6-pc-tracker (possible effort, substance 80)."
+      "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
     },
     {
       "date": "2026-12-31",
       "kind": "new",
-      "text": "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 35)."
+      "text": "Scout spotted NUXX-G/gta6-pc-tracker (possible effort, substance 80)."
     },
     {
       "date": "2026-12-31",
@@ -12297,7 +12336,7 @@
     {
       "date": "2026-12-31",
       "kind": "new",
-      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 93)."
+      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 92)."
     },
     {
       "date": "2026-12-31",
@@ -12417,7 +12456,7 @@
     {
       "date": "2026-12-31",
       "kind": "new",
-      "text": "Scout spotted cat-project-hat/wave64 (possible effort, substance 64)."
+      "text": "Scout spotted cat-project-hat/wave64 (possible effort, substance 62)."
     },
     {
       "date": "2026-12-31",
@@ -12949,12 +12988,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-31T00:02:15.824Z",
-    "lastSummary": "15 refreshed, 1 READMEs changed, 176 new candidates, 42 flagged.",
-    "lastDmcaCheck": "2026-12-31T00:02:15.824Z",
+    "lastRun": "2026-12-31T06:10:04.647Z",
+    "lastSummary": "15 refreshed, 0 READMEs changed, 175 new candidates, 25 flagged.",
+    "lastDmcaCheck": "2026-12-31T06:10:04.647Z",
     "lastEditorRun": "2026-11-24T01:44:45.000Z"
   },
   "headlines": [
+    {
+      "title": "Vodka Continued's GTA VI PC port has received updates v1.1.5 and v1.1.6 Beta 1.",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb2FvbExjTjJCc1U3Z0hoZXVZeWVIMTd0Z1F4WjVjUlFOUHhvWHc5R0JLTnZwMk9zWnhkUmhfcGR1T3VZVXdPU091bUVRR2FDVDJPemZSU1FLWHNWS21yU0t1cnlXVjJYdWg4cnBUTV9tT1pUTXlQX1AtdlBXdkxKU3BJLXdxSnU2QzZxb3JUMWZMRVJ2MUxmbl9lNU1NTWNSdXdmeEk5cklrSlFBNzZj?oc=5",
+      "date": "2026-12-31T03:39:45.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Unofficial PC port of GTA VI Suspect v3.2.2 fixes crashes on graphics cards AMD Radeon",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYm9mQXNZaGFuOVNneGhxajgyU3kyVWpUMkNhbGxmWFM3OHFhMS1hLUtfTFNlTkJMM0dNbXJEV0F0ZzNfYWhxdlNUR1hiVDBHSGxUanZHNE5jcGtULWVvZXZYbzYycThkZHhnLTZ6akZ6UVJ0ay11N3YtSU1VMVF1eEFxWUt3V0JtV0ZqWm9NRVlFYldMbVg5S05RQTJGUzB4Q1JYNVd1YlhmTVN3ZnhXalY1UkhNbjhWcHNBaUhUVQ?oc=5",
+      "date": "2026-12-31T03:04:02.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 PC Release Date and Specs Unannounced; Take-Two Filing Hints at Future Launch",
       "outlet": "Windows Forum",
@@ -13033,6 +13086,13 @@
       "via": "Google News"
     },
     {
+      "title": "Cyberleek Leaks Lucia Customization & GTA 6 NPC Density",
+      "outlet": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYU91VnJldnVFcV9OZ1p6NHNoM3FJZFFJbGpWWnVoUmEtM3h3ellYa0xnZ2Y0UDA2R2JkU0N6YW9LVXpiNGxRMWNrMFNUUGcyaDFyWWo0MkdxTEtaOTc3bTBUWUNOTjVILUxZSmZIdEd0eVZ3cWJXVnlHYTA5aTRicDNkNmVlUQ?oc=5",
+      "date": "2026-12-30T09:55:50.000Z",
+      "via": "Google News"
+    },
+    {
       "title": "GTA 6 Leak 13 Reveals Beach Gameplay as Cyberleek Threatens Prologue Spoilers",
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFU3VmZVeUFwdmdPc0xzQURCZ2dvc2d5RVYzNE9YdklWTDQyNUJoX2ZKMTZYU2Z0QzJkRTJqTTZMSFFDMlM0WjhDNmhTRjlfbVBVdUNvSzdUekRVY3ZqUkxvbVRuTW1ydTJ5NHlPWVRHUFh2LWdDRm0xb3pmN0QxRF96bHFVSHU4Q05tcVQxemdJYXhuVDY4cTJOYlpwQ1NvY3ZYM0VR?oc=5",
@@ -13044,6 +13104,13 @@
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RSmkxUWNRNjFhaGxLaDZoTmM2UTFtNEVteWktZ1NPaUFRTkRxU3QzM2JudldaTldqZ2c4QWJ3OHYwSHFRNFNWNENtVmhsSDJiYjJvTmx1eE5pMEs1ZTRGSFowSTNZbEVKVFFoa0xoMVRhd0plek9BZ3lhTTJ5b28?oc=5",
       "date": "2026-12-30T09:30:28.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "New GTA 6 Leak Reveals the Story Length & Total Number of Missions",
+      "outlet": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON0xjOVUtZFlpaFZ3V0xRdDhpaHpDcmR0OWl5dlFoa2FSVmRGMlc3blJYQXNKdnkxNXJFZHM4aXRXeWF3Y2xwWTZXdnNKRFd1Q0RYUHlwbXpkRGJrQXowc0J3ckNDc0FaTUhwZ2ZmMGtRT3pxeGV6NlZjSzVadGJHeF85NU4zVE53OUN1T04wSDUxVUpw?oc=5",
+      "date": "2026-12-30T09:14:11.000Z",
       "via": "Google News"
     },
     {
@@ -13135,34 +13202,6 @@
       "outlet": "space4games",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10RzNVcGN3YWVXVlp5b2xGbHdwTnlaR3JJR2x4eGlRTWV6MWw4SXE0TWV1R3FkNkVHbWo4b0F6dEJIZXdnNnRTc1BJMF9XM2lUWHgyRXNGTjlQOFAyWG9WTnNCd0xXWTg2U0pjc1c5QzFBRnFfRHlCTEVMMA?oc=5",
       "date": "2026-12-29T16:34:06.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Actor Sues Rockstar Over Unauthorized Likeness",
-      "outlet": "BeritaJejaring.co.id",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FYjRsZjVHd19qRmFGTGV2bTd6cGktVGQ1bXhrMEJkMmZiUlIwVzF2LUJVWEpSY1RpV2ExNC1XUWhhWWhBYlBRdE8wZFRlMkVpM2FTWW1zMFd5emZrS0k4cDk1M25VSm1kQmVqOE1rRUdDc3cxVG9r?oc=5",
-      "date": "2026-12-29T15:51:24.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Actor Sues Rockstar Over Unauthorized Use of His Likeness",
-      "outlet": "Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UWml5Y1JVRkc3dlJiVW5ZQkpIWFIzRnVpb1pIQWc4T0dkcUo3a1VKLTBMN1RreElZengwSjdSS05qZHN0TXljcDdacC1uZWxaR2toVUtCdEptYlU0VUhBdEpwckFuV0FIWUd4WnNUVQ?oc=5",
-      "date": "2026-12-29T15:47:54.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 update leak: Players could soon get two graphics settings they've been asking for – here's what Rock",
-      "outlet": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZHpjSmR1VHRFTzlsZk9oY0xLZEx1WmhOMnZ6bGhYdDctaVVreHZOS3E3UjlPZDlHU2pHUDhjMDlfZElqazU2dGxZY1BoQU5nbnFOZGRRbWwtTDg2b24xTVJEZGpUdmtMR0haY0xsUDR1bHR3RzdYRnZtTWQwWUw1cUQyOGhNSTlFZm8zSm1DdkNJLU4tbF9fcEN6ZVMtaWZic1MzWEptNXVuTWx1WGY3eERJSmZlT1VNWDJ4X3RsMnVxVERDcTRveWZfYi1UeW9uWGxrVzZxWXM1RDlYbklsbnFpVTgyUTFhdG1CQVUzOExQb01xeVN5dlg4bHA2ZG5CWHF0Q21oTTRDWnRFSGIxVG5UWlFYQjZ1dEd1bFFxOTFxMm9oWDlF0gGsAkFVX3lxTFBxTS1lejRIejlVUzhmU0sxaXFzaHN1X0JTUGMyc3ZyZUlZNnFIZGMyQzEtdzVkTWQzSFBiemxyWFNJcXB3WWhTZG9DUmVFaWZDcnpzQVRpLWpYNV9ZRWZleWZ0OU1VdENpZy1aN2xZRmktcnhtZ3c3Zk5VU1BBQTBPMEgzWWdiZmc0NzJfU1JKTmVDNVJRM2g0X2VIVXJuU3liRWhUdXVjaElEY2RtMlI2ZFhuTktHOUR2Qm40TlhhZ3FaNmxtb1RiUjE0dkxrUzhaeS1FYUlwNTBvdGZvOTlGdkd2RG5nanRnNFhTdWdMSWxybDU5VTJCQXdMLWFDTXQ3M1Z6NC15dFhMNThVaWx0dC1CUm9RY25vam5lYV9Nb2s4bDc5MTNjZTFYVw?oc=5",
-      "date": "2026-12-29T15:46:08.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Update Leak: Hidden Graphics Setting Fuels January Patch Rumors",
-      "outlet": "Aktualita.co",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUGJYTUV2UXd4MnF1R2IwUmg3RjBZcmMxZzlCeEdnNmpLaXVidlJQVm1wQnloUHpoVEtLSnY2di1uaElWdG1oNU5kdVBNQW1aY1RwMUpPakI1WHZpeFpITmhGcGhGdVFRR3ZsaVJZbjZGdjBGdTRIdWczSEV3VGpZbUtR?oc=5",
-      "date": "2026-12-29T15:45:26.000Z",
       "via": "Google News"
     }
   ],
